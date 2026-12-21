@@ -30,4 +30,4 @@ jobs:
           accept-android-sdk-licenses: true
 
           name: Kalora-Android
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path
